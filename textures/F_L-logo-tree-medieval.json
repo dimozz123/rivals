@@ -1,1 +1,13 @@
-https://raw.githubusercontent.com/dimozz123/rivals/refs/heads/main/images/F_L-logo-tree-medieval.png
+{
+  "replacement_rules": [
+    {
+      "name": "replace arena texture",
+      "replace_ids": [
+        7658055825
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://raw.githubusercontent.com/dimozz123/rivals/refs/heads/main/images/F_L-logo-tree-medieval.png"
+    }
+  ]
+}
