@@ -1,0 +1,15 @@
+{
+  "replacement_rules": [
+    {
+      "name": "kill to cs headshot",
+      "replace_ids": [
+        16530229695,
+        16530229541,
+        16530229616
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://raw.githubusercontent.com/dimozz123/rivals/refs/heads/main/audio/kill%20sound/sounds/cs-headshot.mp3"
+    }
+  ]
+}
