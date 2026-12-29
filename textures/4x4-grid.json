@@ -1,7 +1,7 @@
 {
   "replacement_rules": [
     {
-      "name": "arena",
+      "name": "texture-4x4grid",
       "replace_ids": [
         7658055825
       ],
