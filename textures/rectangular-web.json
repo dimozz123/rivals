@@ -1,7 +1,7 @@
 {
   "replacement_rules": [
     {
-      "name": "arena",
+      "name": "texture-rectangular web",
       "replace_ids": [
         7658055825
       ],
