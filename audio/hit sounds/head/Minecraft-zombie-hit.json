@@ -1,0 +1,14 @@
+{
+  "replacement_rules": [
+    {
+      "name": "Headshot sound - zombie hit",
+      "replace_ids": [
+        16537337310,
+        16537449730
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://raw.githubusercontent.com/dimozz123/rivals/refs/heads/main/extra%20stuff/Minecraft-zombie-hit.mp3"
+    }
+  ]
+}
