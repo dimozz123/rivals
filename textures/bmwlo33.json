@@ -1,0 +1,13 @@
+{
+  "replacement_rules": [
+    {
+      "name": "texture-bmwlo33",
+      "replace_ids": [
+        7658055825
+      ],
+      "mode": "cdn",
+      "enabled": true,
+      "cdn_url": "https://raw.githubusercontent.com/dimozz123/rivals/refs/heads/main/images/bmwlo%20.png"
+    }
+  ]
+}
